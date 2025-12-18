@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "title": "Understanding JavaScript",
+    "content": "JavaScript closures are a fundamental concept that allows functions to access variables from an enclosing scope or environment even after they leave the scope in which they were declared."
+  },
+  {
+    "id": 2,
+    "title": "A Guide to CSS Flexbox",
+    "content": "CSS Flexbox is a layout model that allows responsive alignment and distribution of space among items in a container, even when their size is unknown or dynamic."
+  },
+  {
+    "id": 4,
+    "title": "Introduction to Machine Learning",
+    "content": "Machine learning is a subset of artificial intelligence that focuses on building systems that can learn from and make decisions based on data."
+  }
+]
